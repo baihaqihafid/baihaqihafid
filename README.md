@@ -22,7 +22,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <b>💻 LANGUAGES</b><br>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baihaqihafid&layout=compact&langs_count=20&hide_title=true&hide_border=true&bg_color=00000000&text_color=8b949e&card_width=250" width="290">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baihaqihafid&layout=compact&langs_count=6&hide_title=true&hide_border=true&bg_color=00000000&text_color=8b949e&card_width=250" width="290">
     </td>
   </tr>
   <tr>
