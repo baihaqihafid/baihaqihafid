@@ -3,8 +3,8 @@
 <table>
   <tr>
     <td colspan="3" align="center">
-      <h3>Ahmad Baihaqi Hafid</h3>
-      <sub>Informatics Student @ UMSIDA · Sidoarjo, Indonesia</sub>
+      <h2>Ahmad Baihaqi Hafid</h2>
+      <b>Informatics Student @ UMSIDA</b> · <sub>Sidoarjo, Indonesia</sub>
     </td>
   </tr>
   <tr>
