@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td colspan="3" align="center">
-      <h3>Ahmad Baihaqi Hafid<br><img src="https://img.shields.io/badge/-_-2563EB?style=flat-square" width="220" height="3"><br><sub>Informatics Student @ UMSIDA · Sidoarjo, Indonesia</sub></h3>
+      <h3>Ahmad Baihaqi Hafid<br><img src="https://img.shields.io/badge/-_-2563EB?style=flat-square" width="220" height="3"><br><sub>Informatics Student | UMSIDA</sub></h3>
     </td>
   </tr>
   <tr>
