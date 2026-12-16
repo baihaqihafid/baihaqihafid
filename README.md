@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**baihaqihafid/baihaqihafid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>Ahmad Baihaqi Hafid</h2>
+<sub>Informatics Student | UMSIDA, Indonesia</sub>
 
-Here are some ideas to get you started:
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <b>⚡ TECH STACK</b><br><br>
+      <img src="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,bootstrap,py,git&perline=5" /><br>
+      <img src="https://img.shields.io/badge/CodeIgniter_4-EF4223?style=flat-square&logo=codeigniter&logoColor=white">
+    </td>
+    <td width="34%" align="center" valign="top">
+      <b>🚀 PROJECTS</b><br><br>
+      <a href="https://github.com/baihaqihafid/hris-modul-izincuti"><b>HRIS Izin & Cuti</b></a><br>
+      <sub>CodeIgniter 4 · PHP · MySQL</sub><br><br>
+      <a href="https://github.com/baihaqihafid/absensi-smki-"><b>Sistem Absensi Siswa</b></a><br>
+      <sub>Laravel · PHP · MySQL</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <b>💻 LANGUAGES</b><br>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baihaqihafid&layout=compact&langs_count=6&hide_title=true&hide_border=true&bg_color=00000000&text_color=8b949e&card_width=260" />
+    </td>
+  </tr>
+</table>
+
+<a href="https://linkedin.com/in/ahmadbaihaqihafid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+<a href="https://www.instagram.com/baihaqihafid_/"><img src="https://img.shields.io/badge/Instagram-7C3AED?style=flat-square&logo=instagram&logoColor=white"></a>
+
+</div>
