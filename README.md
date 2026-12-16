@@ -10,20 +10,10 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <b>⚡ TECH STACK</b><br><br>
-      <sub><b>Backend</b></sub><br>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square">
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square">
-      <img src="https://img.shields.io/badge/CodeIgniter_4-EF4223?style=flat-square"><br>
-      <sub><b>Frontend</b></sub><br>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square">
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=F7DF1E&color=F7DF1E&logoColor=black">
-      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square"><br>
-      <sub><b>Database</b></sub><br>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square"><br>
-      <sub><b>Data & Tools</b></sub><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square">
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square">
+      <img src="https://img.shields.io/badge/Backend-PHP_%C2%B7_Laravel_%C2%B7_CodeIgniter_4-2563EB?style=flat-square&labelColor=1e293b"><br>
+      <img src="https://img.shields.io/badge/Frontend-HTML_%C2%B7_CSS_%C2%B7_JS_%C2%B7_Bootstrap-3B82F6?style=flat-square&labelColor=1e293b"><br>
+      <img src="https://img.shields.io/badge/Database-MySQL-6366F1?style=flat-square&labelColor=1e293b"><br>
+      <img src="https://img.shields.io/badge/Tools-Python_%C2%B7_Git-8B5CF6?style=flat-square&labelColor=1e293b">
     </td>
     <td width="34%" align="center" valign="top">
       <b>🚀 PROJECTS</b><br><br>
@@ -34,7 +24,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <b>💻 LANGUAGES</b><br>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baihaqihafid&layout=compact&langs_count=6&hide_title=true&hide_border=true&bg_color=00000000&text_color=8b949e&card_width=250" width="320">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baihaqihafid&layout=normal&langs_count=6&hide_title=true&hide_border=true&bg_color=00000000&text_color=8b949e&card_width=250" width="310">
     </td>
   </tr>
   <tr>
