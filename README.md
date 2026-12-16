@@ -27,7 +27,7 @@
       <b>PROJECTS</b><br><br>
       <a href="https://github.com/baihaqihafid/hris-modul-izincuti"><b>HRIS Izin & Cuti</b></a><br>
       <sub>CodeIgniter 4 · PHP · MySQL</sub><br><br>
-      <a href="https://github.com/baihaqihafid/absensi-smki-"><b>Sistem Absensi Siswa</b></a><br>
+      <a href="https://github.com/baihaqihafid/absensi-smki-"><b>Sistem Absensi Siswa dan Guru</b></a><br>
       <sub>Laravel · PHP · MySQL</sub>
     </td>
     <td width="33%" align="center" valign="top">
